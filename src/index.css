@@ -1,0 +1,23 @@
+body {
+  font-family: 'Cairo', sans-serif;
+}
+
+.clinic-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 118, 110, 0.12);
+}
+
+html.dark .clinic-card {
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(45, 212, 191, 0.14);
+}
+
+.service-item {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-4px);
+}

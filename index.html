@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smile Dental Clinic — Clinique Dentaire Smile</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Cairo', 'sans-serif'],
+            },
+            animation: {
+              'float-slow': 'floatSlow 9s ease-in-out infinite',
+              'float-delayed': 'floatDelayed 11s ease-in-out infinite',
+            },
+            keyframes: {
+              floatSlow: {
+                '0%, 100%': { transform: 'translate(0px, 0px)' },
+                '50%': { transform: 'translate(18px, -16px)' },
+              },
+              floatDelayed: {
+                '0%, 100%': { transform: 'translate(0px, 0px)' },
+                '50%': { transform: 'translate(-20px, 14px)' },
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-teal-500 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
